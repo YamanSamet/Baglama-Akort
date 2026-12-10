@@ -8,16 +8,16 @@
     <img alt="Android 8.0 ve üzeri" src="https://img.shields.io/badge/Android-8.0%2B-373940">
     <img alt="İnternetsiz çalışır" src="https://img.shields.io/badge/%C3%A7al%C4%B1%C5%9Fma-%C3%A7evrimd%C4%B1%C5%9F%C4%B1-373940">
   </p>
-  <p>
-    <a href="https://github.com/sametyamanxx/Baglama-Akort/releases/latest/download/Baglama-Akort.apk"><strong>Android APK’yı indir</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/sametyamanxx/Baglama-Akort/releases">Tüm sürümler</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/sametyamanxx/Baglama-Akort/issues">Hata bildir</a>
-  </p>
 </div>
 
 ---
+
+## İndir
+
+### [Güncel APK’yı indir](https://github.com/sametyamanxx/Baglama-Akort/releases/latest/download/Baglama-Akort.apk)
+
+Android 8.0 ve üzeri için. Bu bağlantı her zaman en güncel yayınlanan APK’yı
+doğrudan indirir.
 
 ## Akort için gerekenler, fazlası değil
 
@@ -38,13 +38,12 @@ Karışık menüler, zorunlu üyelik, reklam veya internet bağlantısı yok.
 | **Sade görünüm** | Sistemin açık/koyu temasına uyumlu beyaz, gri ve antrasit arayüz. |
 | **Açık kalan ekran** | Uygulama ön plandayken ekran otomatik kapanmaz. |
 
-## İndir ve kullan
+## Kurulum ve kullanım
 
-1. **[Releases bölümünden güncel APK’yı indir.](https://github.com/sametyamanxx/Baglama-Akort/releases/latest)**
-2. Android telefonunda `Baglama-Akort.apk` dosyasını aç.
-3. Android isterse, dosyayı açtığın uygulamaya bu kaynaktan yükleme izni ver.
-4. **Bağlama Akort** uygulamasını aç ve mikrofon iznini ver.
-5. Sessiz bir ortamda tek bir teli çal; nota ve akort sapmasını izle.
+1. İndirdiğin `Baglama-Akort.apk` dosyasını Android telefonunda aç.
+2. Android isterse, dosyayı açtığın uygulamaya bu kaynaktan yükleme izni ver.
+3. **Bağlama Akort** uygulamasını aç ve mikrofon iznini ver.
+4. Sessiz bir ortamda tek bir teli çal; nota ve akort sapmasını izle.
 
 **Gereksinim:** Android 8.0 veya üzeri, mikrofon.
 
@@ -145,9 +144,8 @@ geliştirme sürümünün üzerine kurulabilir. Google Play dağıtımı için a
 bir yayın anahtarı gerekir. İmzalama anahtarları, yerel SDK ayarları ve
 derleme önbellekleri depoya dahil edilmez.
 
-## Sürümler ve geri bildirim
+## Geri bildirim
 
-- [Güncel APK ve sürüm notları](https://github.com/sametyamanxx/Baglama-Akort/releases)
 - [Değişiklik geçmişi](CHANGELOG.md)
 - [Sorun bildir / öneri gönder](https://github.com/sametyamanxx/Baglama-Akort/issues)
 
