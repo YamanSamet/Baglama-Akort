@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Tel" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#47679F</item>
+        <item name="android:windowBackground">#FAFAFC</item>
+    </style>
+</resources>

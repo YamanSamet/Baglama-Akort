@@ -1,0 +1,7 @@
+<!-- Preserve the photograph's wood colors rather than recoloring it with the launcher's accent. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MonochromeLauncherIcon">
+    <background android:drawable="@color/launcher_background" />
+    <foreground android:drawable="@drawable/ic_baglama_foreground" />
+</adaptive-icon>
